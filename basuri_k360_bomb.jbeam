@@ -1,0 +1,40 @@
+{
+"basuri_k360_bomb": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Bomb",
+        "value":2000,
+    },
+
+    "slotType" : "basuri_k360_body_mod",
+
+    "controller": [
+        ["fileName"],
+        ["bomb",],
+    ],
+
+    "glowMap":{
+        "bomb_lights":        {"simpleFunction":"bomblights",   "off":"bomb_lights_flash", "on":"bomb_lights_steady"},
+    },
+
+    "flexbodies":[
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["basuri_k360_bomb", ["basuri_k360_frame_upper"]],
+        ["basuri_k360_bombcover", ["basuri_k360_hvacdoor"]],
+    ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"],
+        ["busbomb_d1", "basuri_k360_bomb_d1",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u1", "basuri_k360_bomb_u1",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u2", "basuri_k360_bomb_u2",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u3", "basuri_k360_bomb_u3",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u4", "basuri_k360_bomb_u4",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u5", "basuri_k360_bomb_u5",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u6", "basuri_k360_bomb_u6",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u7", "basuri_k360_bomb_u7",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u8", "basuri_k360_bomb_u8",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u9", "basuri_k360_bomb_u9",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+        ["busbomb_u0", "basuri_k360_bomb_u0",     "sp18r","sm18r","sp16r",      {"x":0, "y":90, "z":90}, {"x":0, "y":0, "z":0},   {"x":0, "y":-0.013, "z":0}, 0, 1, -1, 1],
+    ],
+},
+}

@@ -1,0 +1,411 @@
+{
+  "citybus.skin.hero" : {
+    "name" : "citybus.skin.hero",
+    "class" : "Material",
+    "persistentId" : "66020997-a07c-4a76-99ae-8223f9545346",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/common/null.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_d.dds",
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 32,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_c.dds",
+        "instanceDiffuse" : true,
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "overlayMap" : "vehicles/citybus/citybus_skin_hero.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 10,
+        "useAnisotropic" : true
+      },
+      {}
+    ],
+    "alphaRef" : 0,
+    "dynamicCubemap" : true,
+    "mapTo" : "citybus.skin.hero",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle",
+    "translucent" : true,
+    "translucentBlendOp" : "None"
+  },
+  "citybus.skin.safari" : {
+    "name" : "citybus.skin.safari",
+    "class" : "Material",
+    "persistentId" : "7a288bbd-2a28-4b9f-9dda-23329ed6ae82",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/common/null.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_d.dds",
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 32,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_c.dds",
+        "instanceDiffuse" : true,
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "overlayMap" : "vehicles/citybus/citybus_skin_safari.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 10,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_dirt.dds",
+        "diffuseMapUV" : true,
+        "useAnisotropic" : true
+      }
+    ],
+    "alphaRef" : 0,
+    "dynamicCubemap" : true,
+    "mapTo" : "citybus.skin.safari",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle",
+    "translucent" : true,
+    "translucentBlendOp" : "None"
+  },
+  "citybus.skin.transit" : {
+    "name" : "citybus.skin.transit",
+    "class" : "Material",
+    "persistentId" : "1f012dc7-f878-4c26-8388-6ecd1e950ea7",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/common/null.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_d.dds",
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 32,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_c.dds",
+        "colorPaletteMap" : "vehicles/citybus/citybus_skin_transit_palette_uv1.dds",
+        "instanceDiffuse" : true,
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "overlayMap" : "vehicles/citybus/citybus_skin_transit.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 10,
+        "useAnisotropic" : true
+      },
+      {}
+    ],
+    "alphaRef" : 0,
+    "dynamicCubemap" : true,
+    "mapTo" : "citybus.skin.transit",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle",
+    "translucent" : true,
+    "translucentBlendOp" : "None"
+  },
+  "citybus.skin.zebra" : {
+    "name" : "citybus.skin.zebra",
+    "class" : "Material",
+    "persistentId" : "25448ae3-cd46-4a61-af8b-e1d78b3bd87a",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/common/null.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_d.dds",
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 32,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_c.dds",
+        "instanceDiffuse" : true,
+        "normalMap" : "vehicles/citybus/citybus_n.dds",
+        "overlayMap" : "vehicles/citybus/citybus_skin_zebra.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 10,
+        "useAnisotropic" : true
+      },
+      {}
+    ],
+    "alphaRef" : 0,
+    "dynamicCubemap" : true,
+    "mapTo" : "citybus.skin.zebra",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle",
+    "translucent" : true,
+    "translucentBlendOp" : "None"
+  },
+  "citybus_seats.skin.safari" : {
+    "name" : "citybus_seats.skin.safari",
+    "class" : "Material",
+    "persistentId" : "1d8405ec-6058-4eee-8ddd-88635df46a54",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "instanceDiffuse" : true,
+        "normalMap" : "vehicles/citybus/citybus_intdetail_n.dds",
+        "overlayMap" : "vehicles/citybus/citybus_skin_safari.dds",
+        "specularMap" : "vehicles/citybus/citybus_intdetail_s.dds",
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_intdetail_d.dds",
+        "diffuseColor" : [ 1, 1, 1, 1.200000047683716 ],
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_intdetail_s.dds",
+        "specularPower" : 32,
+        "useAnisotropic" : true
+      },
+      {},
+      {}
+    ],
+    "mapTo" : "citybus_seats.skin.safari",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle"
+  },
+  "citybus_seats.skin.transit" : {
+    "name" : "citybus_seats.skin.transit",
+    "class" : "Material",
+    "persistentId" : "2498d260-5c00-42b1-9e63-43bcf69b018d",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "colorPaletteMap" : "vehicles/citybus/citybus_skin_transit_palette_uv1.dds",
+        "instanceDiffuse" : true,
+        "normalMap" : "vehicles/citybus/citybus_intdetail_n.dds",
+        "overlayMap" : "vehicles/citybus/citybus_skin_transit.dds",
+        "specularMap" : "vehicles/citybus/citybus_intdetail_s.dds",
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_intdetail_d.dds",
+        "diffuseColor" : [ 1, 1, 1, 1.200000047683716 ],
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_intdetail_s.dds",
+        "specularPower" : 32,
+        "useAnisotropic" : true
+      },
+      {},
+      {}
+    ],
+    "mapTo" : "citybus_seats.skin.transit",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle"
+  },
+  "citybus_seats.skin.zebra" : {
+    "name" : "citybus_seats.skin.zebra",
+    "class" : "Material",
+    "persistentId" : "ed84bfb6-22a8-4789-8642-aac444e57915",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "instanceDiffuse" : true,
+        "normalMap" : "vehicles/citybus/citybus_intdetail_n.dds",
+        "overlayMap" : "vehicles/citybus/citybus_skin_zebra.dds",
+        "specularMap" : "vehicles/citybus/citybus_intdetail_s.dds",
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_intdetail_d.dds",
+        "diffuseColor" : [ 1, 1, 1, 1.200000047683716 ],
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_intdetail_s.dds",
+        "specularPower" : 32,
+        "useAnisotropic" : true
+      },
+      {},
+      {}
+    ],
+    "mapTo" : "citybus_seats.skin.zebra",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle"
+  },
+  "citybus_sign.skin_signtype.flipdot" : {
+    "name" : "citybus_sign.skin_signtype.flipdot",
+    "class" : "Material",
+    "persistentId" : "261dee64-61d7-497a-9737-3d16b849ad32",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/common/null.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "diffuseColor" : [ 0.9200000166893005, 1.120000004768372, 0.07999999821186066, 1 ],
+        "emissive" : true,
+        "overlayMap" : "@busDestinationDsp",
+        "pixelSpecular" : true,
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_d.dds",
+        "diffuseColor" : [ 2, 2, 2, 1.100000023841858 ],
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {}
+    ],
+    "alphaRef" : 0,
+    "dynamicCubemap" : true,
+    "mapTo" : "citybus_sign.skin_signtype.flipdot",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle",
+    "translucent" : true,
+    "translucentBlendOp" : "None"
+  },
+  "citybus_sign.skin_signtype.led_orange" : {
+    "name" : "citybus_sign.skin_signtype.led_orange",
+    "class" : "Material",
+    "persistentId" : "bb5e48be-e192-4a86-9025-236bebe2e3c3",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/common/null.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "diffuseColor" : [ 1.75, 0.8199999928474426, 0, 1 ],
+        "emissive" : true,
+        "glow" : true,
+        "overlayMap" : "@busDestinationDsp",
+        "pixelSpecular" : true,
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_d.dds",
+        "diffuseColor" : [ 1.5, 1.5, 1.5, 1.100000023841858 ],
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {}
+    ],
+    "alphaRef" : 0,
+    "dynamicCubemap" : true,
+    "mapTo" : "citybus_sign.skin_signtype.led_orange",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle",
+    "translucent" : true,
+    "translucentBlendOp" : "None"
+  },
+  "citybus_sign_dmg.skin_signtype.flipdot" : {
+    "name" : "citybus_sign_dmg.skin_signtype.flipdot",
+    "class" : "Material",
+    "persistentId" : "1406ddaf-1339-4252-aa15-7a7db54a9e73",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/common/null.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "diffuseColor" : [ 0.9200000166893005, 1.120000004768372, 0.07999999821186066, 1 ],
+        "emissive" : true,
+        "overlayMap" : "@busDestinationDsp",
+        "pixelSpecular" : true,
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_d.dds",
+        "diffuseColor" : [ 2, 2, 2, 1.100000023841858 ],
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {}
+    ],
+    "alphaRef" : 0,
+    "dynamicCubemap" : true,
+    "mapTo" : "citybus_sign_dmg.skin_signtype.flipdot",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle",
+    "translucent" : true,
+    "translucentBlendOp" : "None"
+  },
+  "citybus_sign_dmg.skin_signtype.led_orange" : {
+    "name" : "citybus_sign_dmg.skin_signtype.led_orange",
+    "class" : "Material",
+    "persistentId" : "8c966170-f748-409c-8b13-71b8c0ca0ce7",
+    "Stages" : [
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/common/null.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/common/null.dds",
+        "diffuseColor" : [ 0, 0, 0, 1 ],
+        "pixelSpecular" : true,
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {
+        "colorMap" : "vehicles/citybus/citybus_d.dds",
+        "diffuseColor" : [ 1.5, 1.5, 1.5, 1.100000023841858 ],
+        "pixelSpecular" : true,
+        "specularMap" : "vehicles/citybus/citybus_s.dds",
+        "specularPower" : 128,
+        "useAnisotropic" : true
+      },
+      {}
+    ],
+    "alphaRef" : 0,
+    "dynamicCubemap" : true,
+    "mapTo" : "citybus_sign_dmg.skin_signtype.led_orange",
+    "materialTag0" : "beamng",
+    "materialTag1" : "vehicle",
+    "translucent" : true,
+    "translucentBlendOp" : "None"
+  }
+}

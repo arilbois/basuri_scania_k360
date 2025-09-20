@@ -1,0 +1,57 @@
+{
+"basuri_k360_adcarriers": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Ad Carriers",
+        "value":250,
+    },
+    "slotType" : "basuri_k360_adcarriers",
+    "slots": [
+        ["type", "default", "description"],
+        ["skin_taxi_ad","taxi_ad_burger","Advertisement"],
+        ["basuri_k360_adcarrier_FL","basuri_k360_adcarrier_FL","Left Advertisement"],
+        ["basuri_k360_adcarrier_FR","basuri_k360_adcarrier_FR","Right Advertisement"],
+        ["basuri_k360_adcarrier_R","basuri_k360_adcarrier_R","Rear Advertisement"],
+    ],
+    "flexbodies":[
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["basuri_k360_adcarrier_queen_L", ["basuri_k360_side_L"]],
+    ],
+},
+"basuri_k360_adcarrier_FL": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left Advertisement",
+        "value":250,
+    },
+    "slotType" : "basuri_k360_adcarrier_FL",
+    "flexbodies":[
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["basuri_k360_adcarrier_queen_L", ["basuri_k360_side_L"]],
+    ],
+},
+"basuri_k360_adcarrier_FR": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right Advertisement",
+        "value":250,
+    },
+    "slotType" : "basuri_k360_adcarrier_FR",
+    "flexbodies":[
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["basuri_k360_adcarrier_queen_R", ["basuri_k360_side_R"]],
+    ],
+},
+"basuri_k360_adcarrier_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Advertisement",
+        "value":250,
+    },
+    "slotType" : "basuri_k360_adcarrier_R",
+    "flexbodies":[
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["basuri_k360_adcarrier_tail", ["basuri_k360_enginedoor"]],
+    ],
+},
+}

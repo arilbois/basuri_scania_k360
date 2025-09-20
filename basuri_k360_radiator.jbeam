@@ -1,0 +1,31 @@
+{
+"basuri_k360_radiator": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Radiator",
+        "value":1600,
+    },
+    "slotType" : "basuri_k360_radiator",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["basuri_k360_radiator", ["basuri_k360_frame_upper","basuri_k360_frame"]],
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"],
+        ["radiatorFanSpin"  , "basuri_k360_radiatorfan", "fm16l","fs16l","fm17l",  {"x":90, "y":0, "z":0}, {"x":0, "y":0, "z":1}    , {"x":0, "y":0, "z":0}, -360, 360, 0, -1],
+    ],
+    "mainEngine":{
+        //cooling system
+        "radiatorArea":0.8,
+        "radiatorEffectiveness":10000,
+        "coolantVolume":10,
+        "radiatorFanType":"electric",
+        "radiatorFanMaxAirSpeed":5,
+        "thermostatTemperature":90,
+
+        "oilRadiatorArea":0.24,
+        "oilRadiatorEffectiveness":3000,
+        "oilThermostatTemperature":100,
+    },
+},
+}
